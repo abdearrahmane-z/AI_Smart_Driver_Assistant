@@ -1,0 +1,70 @@
+# =========================
+# Python cache & compiled
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# PyCharm / JetBrains
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+
+# Training logs
+runs/
+
+# =========================
+# Data
+# =========================
+# datasets/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# Not Available systems
+CarControllerSystem/
+sensorSystem/
+V2N/
+v2vSystem/
+LCD_ToSystemsControl/

@@ -1,0 +1,7 @@
+opencv-python~=4.13.0.92
+numpy~=2.4.4
+keras~=3.14.0
+pygame~=2.6.1
+mediapipe~=0.10.35
+serial~=0.0.97
+keyboard~=0.13.5
