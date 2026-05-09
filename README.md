@@ -4,6 +4,14 @@ An intelligent driver safety and assistance system powered by Artificial Intelli
 This project combines multiple real-time monitoring systems to improve driving safety and reduce road accidents caused by fatigue, distraction, and lane departure.
 
 ---
+## 💻 Available Versions
+
+- 🖥️ **PC Version** — Designed for development, testing, and high-performance execution on desktop/laptop computers.
+
+- 🍓 **Raspberry Pi Version** — Optimized for embedded and portable edge AI deployment.  
+  👉 [View Raspberry Pi Version](https://github.com/abdearrahmane-z/AI_Smart_Driver_Assistant_RaspberryPi)
+
+---
 
 ## ✨ Features
 
